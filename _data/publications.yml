@@ -4,7 +4,7 @@ main:
     authors: Lintong Zhang, <strong>Yearang Lee</strong>, and Seong-Whan Lee* (*Corresponding authors)
     conference_short: NeurIPS
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2026.
-    pdf: https://neurips.cc/virtual/2026/loc/sydney/poster/154066
+    pdf: https://openreview.net/pdf?id=GQbI4onTUV
     code: https://github.com/LIMTONG666/EGDER
     image: ./assets/img/EG-DEM.png
 
