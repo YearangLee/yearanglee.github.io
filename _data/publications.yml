@@ -12,8 +12,8 @@ main:
     authors: <strong>Yearang Lee</strong>, Ho-Joong Kim, and Seong-Whan Lee* (*Corresponding authors)
     conference_short: CVPR
     conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2026.
-    pdf: https://openaccess.thecvf.com/content/CVPR2026/papers/Lee_TF-CADE_Foreground-Concentrated_Text-Video_Alignment_for_Zero-Shot_Temporal_Action_Detection_CVPR_2026_paper.pdf
-    code: https://github.com/
+    pdf: https://arxiv.org/abs/2608.17422
+    code: https://github.com/YearangLee/TF-CADE
     # bibtex: https://bib.
     image: ./assets/img/TF-CADE.png
     notes: Highlight
@@ -33,7 +33,7 @@ main:
     authors: <strong>Yearang Lee</strong>, Ho-Joong Kim, and Seong-Whan Lee* (*Corresponding authors)
     conference_short: NeurIPS
     conference: Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2024.
-    pdf: https://proceedings.neurips.cc/paper_files/paper/2024/file/13250eb13871b3c2c0a0667b54bad165-Paper-Conference.pdf
+    pdf: https://arxiv.org/abs/2612.05297
     code: https://github.com/YearangLee/Ti-FAD
     # bibtex: https://bib.
     image: ./assets/img/Ti-FAD.png
